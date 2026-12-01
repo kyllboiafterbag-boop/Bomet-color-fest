@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bomet Colour Fest – 18th November, Hexa Garden</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --ink:#07061a; --paper:#fff; --yellow:#7dffcf; --orange:#ff7a59; --red:#ff2e7e;
+  --cyan:#4cc9f0; --purple:#7b2ff7; --pink:#f72585; --green:#3a0ca3;
+  --display:'Bowlby One','Impact','Arial Black',sans-serif;
+  --body:'Barlow Condensed','Arial Narrow',Arial,sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{
+  margin:0;background-color:var(--ink);color:var(--paper);font-family:var(--body);
+  background-image:
+    radial-gradient(circle at 12% 8%,var(--green) 0,transparent 32%),
+    radial-gradient(circle at 92% 20%,var(--pink) 0,transparent 36%),
+    radial-gradient(circle at 20% 55%,var(--orange) 0,transparent 30%),
+    radial-gradient(circle at 85% 70%,var(--purple) 0,transparent 36%),
+    radial-gradient(circle at 30% 100%,var(--cyan) 0,transparent 34%);
+  background-attachment:fixed;
+}
+.wrap{max-width:1000px;margin:0 auto;padding:20px 16px 40px}
+.presents{
+  text-align:center;font-weight:800;font-size:clamp(20px,4.5vw,34px);text-transform:uppercase;
+  background:var(--ink);padding:8px 18px;border-radius:6px;width:fit-content;margin:0 auto 18px;
+  border-bottom:3px solid var(--yellow);
+}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;justify-items:center}
+.photo{
+  aspect-ratio:4/5;border-radius:16px;border:4px solid var(--yellow);
+  background:linear-gradient(160deg,#1b0f3a,#0a0612);display:grid;place-items:center;
+  text-align:center;padding:16px;font-size:20px;font-weight:700;color:#d9c9ff;overflow:hidden;
+}
+.photo img{width:100%;height:100%;object-fit:cover}
+.title{text-align:center;transform:rotate(-3deg)}
+.title span{display:block;font-family:var(--display);line-height:.95;text-transform:uppercase;
+  -webkit-text-stroke:3px var(--ink);paint-order:stroke fill;
+  filter:drop-shadow(4px 5px 0 rgba(0,0,0,.75))}
+.t1{font-size:clamp(44px,10vw,92px);color:var(--yellow)}
+.t2{font-size:clamp(52px,12vw,110px);background:linear-gradient(90deg,var(--yellow),var(--orange),var(--red));
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.t3{font-size:clamp(44px,10vw,92px);color:var(--paper)}
+.when{
+  margin-top:20px;background:var(--ink);border:3px solid var(--yellow);border-radius:18px;
+  padding:10px 18px;display:inline-grid;gap:2px;text-align:left;font-weight:800;
+  font-size:clamp(24px,5.5vw,40px);text-transform:uppercase;line-height:1.05;
+}
+.when b{color:var(--yellow)}
+.when .loc{color:var(--yellow)}
+.guest{
+  margin:26px 0 10px;text-align:center;background:var(--ink);border-radius:14px;padding:14px 10px;
+  border:3px solid var(--orange);
+}
+.guest .name{font-family:var(--display);font-size:clamp(54px,14vw,128px);line-height:1;
+  background:linear-gradient(180deg,var(--yellow),var(--orange));-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;-webkit-text-stroke:2px var(--red);text-transform:uppercase}
+.guest .sub{font-size:clamp(26px,6vw,48px);font-weight:800;font-style:italic;text-transform:uppercase}
+.guest .sub em{color:var(--yellow)}
+h2{font-family:var(--display);text-align:center;color:var(--yellow);font-size:clamp(28px,6vw,48px);
+  margin:26px 0 12px;text-transform:uppercase;text-shadow:3px 3px 0 var(--ink)}
+.tickets{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;background:var(--ink);padding:10px;border-radius:10px}
+.tk{border-radius:6px;text-align:center;padding:14px 6px;font-weight:800;text-transform:uppercase}
+.tk small{display:block;font-size:clamp(16px,2.6vw,24px)}
+.tk strong{display:block;font-size:clamp(26px,4.5vw,42px);line-height:1.1}
+.tk.a{background:var(--yellow);color:var(--ink)}
+.tk.b{background:var(--red)}
+.tk.c{background:var(--cyan);color:var(--ink)}
+.tk.d{background:var(--purple)}
+.info{margin-top:14px;background:var(--ink);border-radius:10px;padding:16px;display:grid;
+  grid-template-columns:repeat(3,1fr);gap:16px}
+.info div{font-weight:800;text-transform:uppercase;font-size:clamp(16px,3vw,24px);color:var(--yellow);
+  border-left:2px solid var(--yellow);padding-left:14px}
+.info div:first-child{border-left:0;padding-left:0}
+.info a,.info span{display:block;color:var(--paper);font-size:clamp(22px,4.2vw,36px);text-decoration:none;word-break:break-word;text-transform:none}
+.info a.link{font-size:clamp(15px,2.6vw,20px)}
+a:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.where{margin-top:22px;background:var(--ink);border:3px solid var(--yellow);border-radius:14px;padding:16px;text-align:center}
+.where h3{margin:0 0 4px;font-family:var(--display);font-size:clamp(22px,5vw,34px);color:var(--yellow);text-transform:uppercase}
+.where p{margin:0 0 12px;font-weight:700;font-size:clamp(18px,3.5vw,26px)}
+.where .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.where a{background:var(--cyan);color:var(--ink);font-weight:800;text-transform:uppercase;font-size:clamp(18px,3.5vw,24px);padding:10px 22px;border-radius:999px;text-decoration:none}
+.where a.alt{background:var(--pink);color:var(--paper)}
+.buy{display:block;width:fit-content;margin:22px auto 0;background:var(--yellow);color:var(--ink);
+  font-family:var(--display);font-size:clamp(20px,4vw,28px);padding:14px 30px;border-radius:999px;
+  text-decoration:none;text-transform:uppercase;box-shadow:0 5px 0 var(--red)}
+.buy:active{transform:translateY(3px);box-shadow:0 2px 0 var(--red)}
+.outlets{margin-top:14px;background:var(--ink);border:3px solid var(--cyan);border-radius:14px;padding:16px}
+.outlets h3{margin:0 0 12px;text-align:center;font-family:var(--display);font-size:clamp(20px,4.5vw,30px);color:var(--cyan);text-transform:uppercase}
+.outlets ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.outlets li{background:var(--purple);border-radius:8px;padding:12px 10px;text-align:center;font-weight:800;text-transform:uppercase;font-size:clamp(20px,4vw,30px);line-height:1.1}
+.outlets li:nth-child(2){background:var(--pink)}
+.outlets li:nth-child(3){background:var(--orange);color:var(--ink)}
+.outlets li:nth-child(4){background:var(--cyan);color:var(--ink)}
+.social{margin-top:22px;background:var(--ink);border:3px solid var(--pink);border-radius:14px;padding:16px;text-align:center}
+.social h3{margin:0 0 12px;font-family:var(--display);font-size:clamp(22px,5vw,34px);color:var(--pink);text-transform:uppercase}
+.social .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.social a{font-weight:800;text-transform:uppercase;font-size:clamp(18px,3.5vw,24px);padding:10px 22px;border-radius:999px;text-decoration:none;color:var(--ink)}
+.social a.ig{background:var(--pink);color:var(--paper)}
+.social a.wa{background:var(--yellow)}
+.social a.fb{background:var(--cyan)}
+@media (max-width:700px){.outlets ul{grid-template-columns:1fr}}
+@media (max-width:700px){
+  .hero{grid-template-columns:1fr}
+  .tickets{grid-template-columns:1fr 1fr}
+  .info{grid-template-columns:1fr}
+  .info div{border-left:0;padding-left:0}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="presents">Bomet Color Fest presents</p>
+
+  <section class="hero">
+    <div style="text-align:center">
+      <div class="title" aria-label="Bomet Colour Fest">
+        <span class="t1">Bomet</span>
+        <span class="t2">Colour</span>
+        <span class="t3">Fest</span>
+      </div>
+      <div class="when">
+        <span><b>18th</b> November</span>
+        <span class="loc">Hexa Garden</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="guest">
+    <div class="name">Unruly</div>
+    <div class="sub">Will be <em>attending</em></div>
+  </section>
+
+  <h2>Tickets</h2>
+  <section class="tickets">
+    <div class="tk a"><small>Early bird</small><strong>KSh 250</strong></div>
+    <div class="tk b"><small>Group of 4</small><strong>KSh 1,000</strong></div>
+    <div class="tk c"><small>Gate</small><strong>KSh 350</strong></div>
+    <div class="tk d"><small>Couple</small><strong>KSh 500</strong></div>
+  </section>
+
+  <section class="info">
+    <div>M-Pesa number:<span>0796832717</span></div>
+    <div>For more info:<a href="tel:0796832717">0796832717</a></div>
+    <div>Tickets available at<span style="font-size:clamp(18px,3.2vw,26px)">Airtel Winnie Shop, Webstore, Kilimall Kilishop, Deed Xpress Station</span><span style="font-size:clamp(16px,2.8vw,22px);color:var(--yellow)">Bomet town, near Ola Petrol Station</span></div>
+  </section>
+
+  <section class="where">
+    <h3>Find Hexa Garden</h3>
+    <p>18th November · Hexa Garden</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Hexa+Garden+Bomet+Kenya" target="_blank" rel="noopener">Open map</a>
+      <a class="alt" href="https://www.google.com/maps/dir/?api=1&destination=Hexa+Garden+Bomet+Kenya" target="_blank" rel="noopener">Get directions</a>
+    </div>
+  </section>
+
+  <section class="social">
+    <h3>Follow &amp; chat with us</h3>
+    <div class="row">
+      <a class="ig" href="https://www.instagram.com/blunt._humuor/" target="_blank" rel="noopener">Instagram</a>
+      <a class="wa" href="https://wa.me/254796832717" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="fb" href="https://www.facebook.com/profile.php?id=61590824186352" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </section>
+</main>
+</body>
+</html>
